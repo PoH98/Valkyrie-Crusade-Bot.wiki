@@ -7,7 +7,7 @@
 * Step 6: Back to your main() or something like Form Load, make sure the framework detected your scriptInterface and Emulators installed on PC, copy the code below!
 ***
 
-`OCR.PrepairOcr();//Make Script able to read text`
+`OCR.PrepairOcr();//Make Script able to read text, default english. for more info, watch wiki!!`
 
 `Variables.EmulatorPath();//Let script load and get emulators on the PC`
 
