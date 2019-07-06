@@ -1,10 +1,10 @@
 ## BotFramework.dll Installation
 * Step 1: Start Visual Studio, Add reference to BotFramework.dll
 * Step 2: Add using BotFramework; to your top of the code
-* Step 3: Create new class, named it whatever with : ScriptInterface (Example: public class VCBotScript : ScriptInterface)
+* Step 3: Create new class, named it whatever with : ScriptInterface (Example: `public class VCBotScript : ScriptInterface`)
 * Step 4: There will have error appears, right click and click quick actions, implement Interface
 * Step 5: A function will be generated, write your script inside it
-* Step 6: Back to your main() or something like Form Load, make sure the framework detected your scriptInterface and Emulators installed on PC, copy the code below!
+* Step 6: Back to your `main()` or something like Form Load, make sure the framework detected your scriptInterface and Emulators installed on PC, copy the code below!
 ***
 
 `OCR.PrepairOcr();//Make Script able to read text, default english. for more info, watch wiki!!`
@@ -33,6 +33,4 @@
 * Add `using BotFramework;` at the top of document
 * Add `: EmulatorInterface` to your class
 * Implement interface and you will get a few functions, there will how the framework control your emulator!
-
-## Script Writting
-As this framework is super flexible (for me), you can just use the code directly. I will update this wiki if I have free time XD!!
+* After compiled, place the dll to Emulators folder and start the bot, it will able to load your extension now if you contains the code `Variables.EmulatorPath();//Let script load and get emulators on the PC`
