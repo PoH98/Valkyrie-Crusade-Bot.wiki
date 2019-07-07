@@ -7,7 +7,7 @@ So here are some functions that had been included for controlling the emulator. 
 * `BotCore.StartEmulator()` - Start Emulator which is already loaded in Variables.EmulatorPath()
 * `BotCore.ConnectAndroidEmulator()` - Connect the started emulator and minitouch and Adb and etc.... make sure you started the emulator first before connect
 * `BotCore.ResizeEmulator()` - resize the emulator according to Variables.EmulatorHeight, EmulatorsWidth and EmulatorsDpi
-* 'BotCore.RestartEmulator()` - restart emulator
+* `BotCore.RestartEmulator()` - restart emulator
 * `BotCore.CloseEmulator()` - close the emulator
 * `BotCore.EjectSocket()` - removes saved temp file's records on which socket is currently in use and set all sockets to null
 
