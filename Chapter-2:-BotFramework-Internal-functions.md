@@ -20,6 +20,7 @@ So here are some functions that had been included for controlling the emulator. 
 
 ## Image Detection
 * `BotCore.ImageCapture()` - Screenshot current frame of emulator, return bytes array of image
+> The image capture mostly will use Emulator's shared path for capturing and reading. Try use Variables.NeedPull to pull the screenshot to other places if developing emulator extension if the emulator doesn't support shared path!
 * `BotCore.FindImage(Bitmap bitmap, Bitmap find, bool Graystyle)` or `BotCore.FindImage(byte[] screencapture, string findPath, bool GrayStyle)` or `BotCore.FindImage(byte[] screencapture, byte[] image)` or `indImage(byte[] screencapture, Bitmap find, bool GrayStyle)` - Find template from original image. If found return point, else return null
 > Graystyle is changing the image and template to black white gray, for faster detection. However will not work if image need to detect colors!
 > findPath is the path of the template image
@@ -41,7 +42,7 @@ So here are some functions that had been included for controlling the emulator. 
 * `BotCore.StartGame(Bitmap icon, byte[] img)` - find for the app icon in screenshot and click it. Not recommanded!
 * `BotCore.StartGame(string packagename)` - start app with using app's package name. Recommand!
 * `BotCore.GameIsForeground(string packagename)` - check if app with package name is on foreground, return true or false
-* `BotCore.InstallApk(string path) - install application into android, path will be the apk path from PC
+* `BotCore.InstallApk(string path)` - install application into android, path will be the apk path from PC
 * `BotCore.KillGame(string packagename)` - kill the app with package name
 * `BotCore.Pull(string from, string to)` - Pull file from emulator to PC
 * `BotCore.Push(string from, string to, int permission)` - Push file from PC to emulator
