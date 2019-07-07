@@ -4,10 +4,6 @@ So here are some functions that had been included for controlling the emulator. 
 > As you remember installation, there will be haven't started any process yet, this have to be handled by you as sometimes you might want the script to close emulators or some disconnection. However don't be scared, I had prepaired all the functions!
 
 ## Emulator Starting & Connecting & Closing
-> public variables
-* `Variables.Proc`(Process) - The emulator process, do not attach other processes into this!! Set it to null everytime you closes the emulator and the script will detected closed emulator
-* `Variables.Controlled_Device`(Object) - The android system that is connected with the framework
-> public functions
 * `BotCore.StartEmulator()` - Start Emulator which is already loaded in Variables.EmulatorPath()
 * `BotCore.ConnectAndroidEmulator()` - Connect the started emulator and minitouch and Adb and etc.... make sure you started the emulator first before connect
 * `BotCore.ResizeEmulator()` - resize the emulator according to Variables.EmulatorHeight, EmulatorsWidth and EmulatorsDpi
