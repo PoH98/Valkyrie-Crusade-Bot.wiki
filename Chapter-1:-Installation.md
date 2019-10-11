@@ -1,6 +1,6 @@
 ## BotFramework.dll Installation
 * Step 1: Start Visual Studio, Add reference to BotFramework.dll
-* Step 2: Add using BotFramework; to your top of the code
+* Step 2: Add `using BotFramework;` to your top of the code
 * Step 3: Create new class, named it whatever with : ScriptInterface (Example: `public class VCBotScript : ScriptInterface`)
 * Step 4: There will have error appears, right click and click quick actions, implement Interface
 * Step 5: A function will be generated, write your script inside it
