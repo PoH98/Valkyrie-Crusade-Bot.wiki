@@ -5,5 +5,5 @@ Here will be 3 logs settings for the framework.
 * `Variables.richtextbox` set it with the richtextbox on the UI for showing logs when runtime
 ## Runtime
 * `Variables.ScriptLog(string log, Color color)` will write the log as script log, which will shows on the UI with the color setup. Color can be ignored if you just want a black color log.
-* `Variables.AdvanceLog(string log)` write the log as advanced version, which is normally not shown in UI, but written into the file. Use this for extra logs which is not for normal users
-
+* `Variables.AdvanceLog(string log)` write the log as advanced version, which is normally not shown in UI, but written into the file. Use this for extra logs which is not for normal users, but still can be shown when `Variables.AdvanceLogShow = true` with red color log on `Variables.richtextbox`
+* `Debug_.WriteLine(string log)` write the log to file directly, almost same as AdvanceLog but this one will confirm no shown on UI
