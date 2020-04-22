@@ -19,8 +19,11 @@ So here are some functions that had been included for controlling the emulator. 
 * `BotCore.Delay(int miliseconds)`(not recommand as fixed delay can be caught easily and get banned) or `BotCore.Delay(int mintime, int maxtime)` or `BotCore.Delay(int randomtime, bool accurate)` or `BotCore.Delay(TimeSpan time)` - create delays between click or other operations with random or accurate delay
 
 ## Image Detection
-* `BotCore.ImageCapture()` - Screenshot current frame of emulator, return bytes array of image
+* `Screenshot.ImageCapture()` - Screenshot current frame of emulator, return bytes array of image
 > The image capture mostly will use Emulator's shared path for capturing and reading. Try use Variables.NeedPull to pull the screenshot to other places if developing emulator extension if the emulator doesn't support shared path!
+
+> As newer version now supports WinAPI Capture, so you can active `Variables.ForceWinApi` to force capturing using winApi, which is more faster but sometimes will get black images. Use `Variables.DebugImage = true` to verify that
+
 * `BotCore.FindImage(Bitmap bitmap, Bitmap find, bool Graystyle)` or `BotCore.FindImage(byte[] screencapture, string findPath, bool GrayStyle)` or `BotCore.FindImage(byte[] screencapture, byte[] image)` or `indImage(byte[] screencapture, Bitmap find, bool GrayStyle)` - Find template from original image. If found return point, else return null
 > Graystyle is changing the image and template to black white gray, for faster detection. However will not work if image need to detect colors!
 > findPath is the path of the template image
