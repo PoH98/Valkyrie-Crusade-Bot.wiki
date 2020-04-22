@@ -22,7 +22,9 @@ So here are some functions that had been included for controlling the emulator. 
 * `Screenshot.ImageCapture()` - Screenshot current frame of emulator, return bytes array of image
 > The image capture mostly will use Emulator's shared path for capturing and reading. Try use Variables.NeedPull to pull the screenshot to other places if developing emulator extension if the emulator doesn't support shared path!
 
-> As newer version now supports WinAPI Capture, so you can active `Variables.ForceWinApi` to force capturing using winApi, which is more faster but sometimes will get black images. Use `Variables.ImageDebug = true` to verify that. Cautious to disable this before release as it will keep storing screenshot images on the harddisk without deleting it!
+> As newer version now supports WinAPI Capture, so you can active `Variables.ForceWinApiCapt` to force capturing using winApi, which is more faster but sometimes will get black images. Use `Variables.ImageDebug = true` to verify that. Cautious to disable this before release as it will keep storing screenshot images on the harddisk without deleting it!
+
+> If not force WinAPI for capturing which means user can select which to use, use `Variables.WinApiCapt` to define it capturing using WinAPI or Adb
 
 * `BotCore.FindImage(Bitmap bitmap, Bitmap find, bool Graystyle)` or `BotCore.FindImage(byte[] screencapture, string findPath, bool GrayStyle)` or `BotCore.FindImage(byte[] screencapture, byte[] image)` or `indImage(byte[] screencapture, Bitmap find, bool GrayStyle)` - Find template from original image. If found return point, else return null
 > Graystyle is changing the image and template to black white gray, for faster detection. However will not work if image need to detect colors!
