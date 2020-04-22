@@ -1,0 +1,2 @@
+Thanks for supporting the BotFramework project! If any bugs found, just let me know in issues! Lets the bot conquer the world!
+> Brought to you by PoH98 and special thanks to Unbotify and MyBot giving me so much data to bypass bot detections.
